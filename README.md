@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hi, I'm Saket.<br><br>A B.Tech CSE (AI & ML) student passionate about technology, AI, cybersecurity, and game development.<br><br>Currently learning Python, building projects, and exploring how intelligent systems work.<br><br>Always curious. Always learning.<br>
+# Hi, I'm Saket 👨🏻‍💻
+<br><br>A B.Tech CSE (AI & ML) student passionate about technology, AI, cybersecurity, and game development.<br><br>Currently learning Python, building projects, and exploring how intelligent systems work.<br><br>Always curious. Always learning.<br>
 
 
 ## 🌐 Socials:
@@ -14,6 +14,3 @@ Hi, I'm Saket.<br><br>A B.Tech CSE (AI & ML) student passionate about technology
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=saketverse&theme=dark&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
